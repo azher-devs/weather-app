@@ -212,15 +212,36 @@ Weather app/
             └── favoritesStorage.js
 ```
 
-### Directory & File Responsibilities
+## How to Run the Project
 
-- **`index.html` / `vite.config.js` / `package.json`**: HTML entry document (loading `Space Grotesk` and `DM Sans` fonts), Vite + React + Tailwind v4 build configuration, and project scripts (`dev`, `build`, `preview`).
-- **`docs/screenshots/`**: Captured UI screenshots embedded in the `Screens` section of `README.md`.
-- **`src/main.jsx` & `src/App.jsx`**: Application bootstrap mounting `WeatherDashboard` into `#root`.
-- **`src/index.css`**: Central Tailwind CSS v4 `@theme` color/shadow/font tokens and reusable Neo-Brutalist utility classes (`.neo-card`, `.neo-card-lg`, `.neo-button`, `.neo-scroll`).
-- **`src/presentation/pages/WeatherDashboard.jsx`**: Top-level page wiring business hooks to UI components and managing responsive layout, loading skeletons, and error banners.
-- **`src/presentation/components/`**: Focused presentational components for navigation, debounced search, current weather hero card, 2×2 details grid, 24-hour strip, 7-day card, favorites slide-over drawer, skeleton loader, custom weather SVGs, and background framing graphics.
-- **`src/business/hooks/`**: Custom React hooks coordinating weather fetching (`useWeather`), debounced city search (`useCitySearch`), saved cities (`useFavorites`), and browser location detection (`useGeolocation`).
-- **`src/business/utils/`**: Pure formatting, transformation, WMO weather-code mapping, and unit conversion helpers.
-- **`src/data/services/`**: External HTTP clients for Open-Meteo Forecast (`weatherService.js`) and geocoding/reverse-geocoding (`geocodingService.js`).
-- **`src/data/storage/favoritesStorage.js`**: Safe `localStorage` persistence wrapper for favorite cities, unit selection, and last viewed city.
+Install the dependencies and start the Vite development server:
+
+```bash
+npm install
+npm run dev
+```
+
+Open the local URL printed in the terminal (usually `http://localhost:5173`). To create and preview a production build, run:
+
+```bash
+npm run build
+npm run preview
+```
+
+## Push to GitHub
+
+Commit your changes and push them to the `main` branch:
+
+```bash
+git add .
+git commit -m "Describe your changes"
+git push origin main
+```
+
+If you are setting up the GitHub remote for the first time, add it and set the branch upstream:
+
+```bash
+git remote add origin https://github.com/azher-devs/weather-app.git
+git branch -M main
+git push -u origin main
+```
