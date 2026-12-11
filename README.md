@@ -227,21 +227,3 @@ Open the local URL printed in the terminal (usually `http://localhost:5173`). To
 npm run build
 npm run preview
 ```
-
-## Push to GitHub
-
-Commit your changes and push them to the `main` branch:
-
-```bash
-git add .
-git commit -m "Describe your changes"
-git push origin main
-```
-
-If you are setting up the GitHub remote for the first time, add it and set the branch upstream:
-
-```bash
-git remote add origin https://github.com/azher-devs/weather-app.git
-git branch -M main
-git push -u origin main
-```
